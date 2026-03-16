@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+<h1>Print test</h1>
+<pre id="log"></pre>
+
+<script>
+const log = document.getElementById('log');
+
+function print(msg) {
+    log.textContent += msg + '\n';
+    console.log(msg);
+}
+
+print("Hello world.")
+  
+</script>
+</body>
+</html>
